@@ -18,7 +18,7 @@ A modern, multi-tenant queue management system that streamlines customer service
 ### Stuff Call Next Page
 
 ![Landing Page](<./screenshots/Screenshot%20(1).png>)
-_Add and manage team members_
+_Calling for customer with with the Display board_
 
 ### Public Display
 
