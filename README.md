@@ -1,4 +1,4 @@
-# Roha Queue Management System 🎯
+# Manage Queue 🎯
 
 A modern, multi-tenant queue management system that streamlines customer service operations for businesses and organizations.
 
